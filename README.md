@@ -1,3 +1,4 @@
+<img width="893" height="895" alt="Screenshot 2026-12-10 203638" src="https://github.com/user-attachments/assets/71464e97-b29d-4cac-b198-d82649a6e544" />
 # my-portfolio
 #my website that i made with html and css cause tailwind is too hard.
 
